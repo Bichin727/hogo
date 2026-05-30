@@ -1,7 +1,10 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://bichin727.github.io/hogo/'
 locale = 'en-us'
 title = 'My New Hugo Project'
 theme = 'FixIt'
+
+[caches.images]
+dir = ':cacheDir/images'
 
 # FixIt v1 dev theme warning (optional)
 ignoreLogs = ['warning-v1-dev']
