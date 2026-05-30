@@ -1,0 +1,7 @@
+# Hugo
+/public/
+/resources/
+.hugo_build.lock
+
+# Local Dart Sass binary (install via scripts/setup-dart-sass.ps1)
+/tools/dart-sass/

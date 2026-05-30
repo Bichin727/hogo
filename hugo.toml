@@ -1,0 +1,11 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'My New Hugo Project'
+theme = 'FixIt'
+
+# FixIt v1 dev theme warning (optional)
+ignoreLogs = ['warning-v1-dev']
+
+# Allow project-local Dart Sass (Windows resolves sass.bat to a full path)
+[security.exec]
+allow = ['^(dart-)?sass(-embedded)?(\\.bat)?$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$']
